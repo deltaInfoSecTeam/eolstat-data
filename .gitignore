@@ -1,0 +1,10 @@
+# Release assets are published as release files, never committed
+*.json
+*.html
+*.zip
+*.tar.xz
+STAND
+MANIFEST.sha256*
+SHA256SUMS
+.env
+*.key
