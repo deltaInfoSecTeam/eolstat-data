@@ -1,0 +1,4 @@
+# Öffentlicher Schlüssel, mit dem der Workflow data-feed das Datenrepo signiert (allowed_signers-Format).
+# Prüfung in scripts/fetch-feed.sh: ssh-keygen -Y verify -I feed -n eolstat-feed
+# Zeile: feed namespaces="eolstat-feed" ssh-ed25519 AAAA...
+feed namespaces="eolstat-feed" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF0vKbHAht2crwKLdc33ssviauq4KTx22NFTKbmqTpLZ

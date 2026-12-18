@@ -1,0 +1,19 @@
+Data licence notice
+
+This repository publishes data compiled from third-party sources. The data stays
+under the terms of each source; see "Sources and licences" in README.md:
+
+- NVD (NIST): public domain in the United States. This product uses data from the
+  NVD API but is not endorsed or certified by the NVD.
+- endoflife.date: MIT License.
+- OSV (osv.dev): Apache License 2.0; per-source terms apply.
+- EPSS (FIRST.org): used with attribution.
+- CISA Known Exploited Vulnerabilities catalog: CISA, public domain.
+- MITRE ATT&CK mappings (Center for Threat-Informed Defense): Apache License 2.0.
+
+The built page (eolstat.html, eolstat-offline.zip) is part of linux-support-radar
+and is licensed under the PolyForm Noncommercial License 1.0.0
+(https://polyformproject.org/licenses/noncommercial/1.0.0/). The deltaInfoSec name,
+coat of arms and logos are not licensed.
+
+Required Notice: Copyright (c) 2026 deltaInfoSec
