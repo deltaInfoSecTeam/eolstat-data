@@ -1,14 +1,21 @@
 Data licence notice
 
 This repository publishes data compiled from third-party sources. The data stays
-under the terms of each source; see "Sources and licences" in README.md:
+under the terms of each source. The required notices and full licence texts are
+in THIRD-PARTY-NOTICES.txt, which is part of this repository and of every release:
 
+- endoflife.date: MIT License.
+- Debian distro-info-data: ISC License.
+- Fedora Bodhi, Alpine releases.json, Red Hat Product Life Cycles: terms of the
+  respective website.
 - NVD (NIST): public domain in the United States. This product uses data from the
   NVD API but is not endorsed or certified by the NVD.
-- endoflife.date: MIT License.
-- OSV (osv.dev): Apache License 2.0; per-source terms apply.
-- EPSS (FIRST.org): used with attribution.
-- CISA Known Exploited Vulnerabilities catalog: CISA, public domain.
+- CISA Known Exploited Vulnerabilities catalog: CC0 1.0.
+- EPSS (FIRST.org, data provided by Empirical Security): used with attribution.
+- OSV (osv.dev), licence of each source: Debian and Red Hat CC BY 4.0,
+  AlmaLinux MIT, Rocky Linux BSD, Alpine SecDB and Ubuntu Security Notices
+  CC BY-SA 4.0. Backport data derived from Alpine and Ubuntu records is shared
+  under CC BY-SA 4.0.
 - MITRE ATT&CK mappings (Center for Threat-Informed Defense): Apache License 2.0.
 
 The built page (eolstat.html, eolstat-offline.zip) is part of linux-support-radar
