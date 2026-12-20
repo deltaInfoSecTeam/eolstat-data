@@ -1,6 +1,6 @@
-# linux-support-radar-data
+# eolstat-data
 
-Nightly data snapshot for linux-support-radar (support dates, CVEs, backport data).
+Nightly data snapshot for eolstat (support dates, CVEs, backport data).
 Published as release assets; the newest release is `latest`. Older releases are removed.
 
 | File | Content |
